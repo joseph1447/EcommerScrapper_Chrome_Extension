@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Product AI Content Replacer",
+  "description": "Scrapes product info and replaces it with AI-generated content from Gemini.",
+  "version": "1.0",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    "16": "icons/find-replace-line-16.png",
+    "48": "icons/find-replace-line-48.png",
+    "128": "icons/find-replace-line-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/find-replace-line-16.png",
+    "48": "icons/find-replace-line-48.png",
+    "128": "icons/find-replace-line-128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
